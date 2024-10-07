@@ -1,5 +1,3 @@
-# ModHa - Roadmap
-
 This page documents functionalities that are planned to be added to the ModHa. They are listed by order of priority, but this order might be subject to change depending on various conditions.
 
 #### To be fixed asap
