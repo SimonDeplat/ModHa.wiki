@@ -47,3 +47,5 @@ To get an overview of ModHa's available synth Symbols, evaluate `~gmDef.dumpSynt
 #### The interface
 
 Now, that the program is started, let's get into it:
+
+[[/img/hellowWorld.png]]
