@@ -12,7 +12,7 @@ You can either use the dedicated interface (in ScIDE, Language > Quarks), or eva
 #### ModHa files
 When this is done, simply fetch the Git repository, either by hand or using `git clone https://github.com/SimonDeplat/ModHa.git`.
 
-Then, you're ready to [get started](https://github.com/SimonDeplat/ModHa/wiki/Usage).
+Then, you're ready to [get started](Usage.md)
 
 ### Updates
 Since the ModHa is still in BETA, I'd advocate making a copy of your presets folder before updating, if needed.
