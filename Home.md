@@ -1,6 +1,6 @@
 Welcome to the ModHa wiki!
 
-Here's the topic list:
+Here's the topics list:
 
 - [[Installation & Updates|Installation-&-Updates]]
 - [[Getting started using the ModHa|Usage]]
