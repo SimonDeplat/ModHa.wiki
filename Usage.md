@@ -2,7 +2,7 @@
 Please note that ModHa is currently under BETA. This means it might be unstable, subject to change, not quite as good as you'd like, etc.
 
 #### Getting started
-Currently, the best way to use the ModHa is to use the *invokeGrid.scd* file as a template:
+The best way to use the ModHa is to use the *invokeGrid.scd* file as a template:
 
 ```
 (
@@ -43,3 +43,7 @@ To get an overview of ModHa's available synth Symbols, evaluate `~gmDef.dumpSynt
 - _\discrete_: a synth that starts then ends at specific points in time, like a guitar note.
 - _\effect_: a synth that takes other synths as inputs and modify their sound, like a guitar pedal.
 - _\input_: a synth that allows to plug external sources within the ModHa.
+
+#### The interface
+
+Now, that the program is started, let's get into it:
