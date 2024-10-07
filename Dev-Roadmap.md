@@ -6,7 +6,10 @@ This page documents functionalities that are planned to be added to the ModHa. T
 
 #### Before BETA
 
+- quick outView revamp + synth name indexing (reverb, reverb 2, etc)
+
 - standard effects implementation
+  
   - HPF / LPF / RLPF / etc...
   - Compander
   - Sidechain
@@ -21,8 +24,11 @@ This page documents functionalities that are planned to be added to the ModHa. T
   - Repanner
   - MonoToStereo
   - StereoToMono
+
 - out views
+  
   - amp -> limiter (+ spectro)
+
 - BETA documentation
 
 #### After BETA Release

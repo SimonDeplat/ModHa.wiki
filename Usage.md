@@ -1,5 +1,3 @@
-
-
 Please note that ModHa is currently under BETA. This means it might be unstable, subject to change, not quite as good as you'd like, etc.
 
 #### Getting started
