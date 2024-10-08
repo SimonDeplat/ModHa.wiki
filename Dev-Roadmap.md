@@ -22,6 +22,7 @@ This page documents functionalities that are planned to be added to the ModHa. T
   - Repanner
   - MonoToStereo
   - StereoToMono
+  - Resonator
 
 - out views
   
@@ -32,6 +33,8 @@ This page documents functionalities that are planned to be added to the ModHa. T
 #### After BETA Release
 
 - 'sticky' implementation
+- save/load global project
+  - save synth interconnections, fallback to defaultOut if needed
 - keyboard shortcuts
   - enter: play/stop
   - tab | ctrl + tab: switch tab
@@ -40,6 +43,7 @@ This page documents functionalities that are planned to be added to the ModHa. T
   - ctrl + shift + s: save as (but what ?)
   - ctrl + o: load (but what ?)
   - ctrl + q: quit
+  - ctrl + f: fullscreen
 - synth addition/deletion (UI)
 - synth parameters:
   - time parameter
@@ -53,8 +57,6 @@ This page documents functionalities that are planned to be added to the ModHa. T
 - sample player with pianoRoll
 - node view for synths wiring (effects / out)
 - synths rythms can be shorter or larger than conductor's reference rythm
-- save/load global project
-  - save synth interconnections, fallback to defaultOut if needed
 - ability to defer modifications to a point in time (start of a cycle)
 - group modifications before applying at once (deferred or not)
 - MIDI implementation
