@@ -6,18 +6,16 @@ This page documents functionalities that are planned to be added to the ModHa. T
 
 #### Before BETA
 
-- quick outView revamp + synth name indexing (reverb, reverb 2, etc)
+- synth name indexing (reverb, reverb 2, etc)
 
 - standard effects implementation
   
-  - HPF / LPF / RLPF / etc...
   - Compander
   - Sidechain
-  - Limiter
   - Echo
   - Distortion
   - Multi EQ (?)
-  - LFO
+  - LFO: need to think about it -> SinLFOAmp?
   - Spatialisation
   - Ringmod
   - Flanger
@@ -42,7 +40,7 @@ This page documents functionalities that are planned to be added to the ModHa. T
   - ctrl + shift + s: save as (but what ?)
   - ctrl + o: load (but what ?)
   - ctrl + q: quit
-- synth addition/deletion
+- synth addition/deletion (UI)
 - synth parameters:
   - time parameter
   - frequency parameter
