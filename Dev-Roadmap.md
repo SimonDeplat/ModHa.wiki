@@ -2,7 +2,7 @@ This page documents functionalities that are planned to be added to the ModHa. T
 
 #### To be fixed asap
 
-- all clear :)
+- ~gmDef[\loader] / ~gmDef[\textInput] should be window instances. I think this means implementing a proper windowing system now...
 
 #### Before BETA
 
