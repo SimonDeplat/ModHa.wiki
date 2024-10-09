@@ -91,7 +91,7 @@ Here's how our `freq` parameter metadatas could look like:
 	min: 20,
 	max: 20000,
 	scale: \exp,
-),
+)
 ```
 
 Since we're here, maybe metadatas aren't restricted to the synth parameter, but concern the whole SynthDef itself ? We could indicate a synth name, whether it is discrete or continuous, if it should be re-tuned when the scale changes...
@@ -105,3 +105,5 @@ Since we're here, maybe metadatas aren't restricted to the synth parameter, but 
 	tunable: true,
 )
 ```
+
+So this is what a GMDef file is: a SynthDef along some metadatas that can be interpreted by the ModHa to include it inside its DAW architecture:
