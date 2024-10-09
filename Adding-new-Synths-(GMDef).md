@@ -66,3 +66,42 @@ Out.ar(out, snd);
 
 This is the definition itself: a formula that describes the physics of the sound. In other word, this is signal processing.
 
+Now that the definition is loaded, we can use it to trigger actual synths:
+
+`Synth(\mySynth)`
+
+`Synth(\mySynth, [\freq, 330])`
+
+#### Grahical incertitude
+
+At this point, we produce sound, but we have no graphical interface. It would be good to have, let's say, a slider to control the synth frequency.
+
+But a problem arises at this point: the computer has absolutely no idea what he's doing! Since we're humans, we have the ability to think about the problem quickly. This is a frequency parameter, but we can only hear frequencies between 20 and 20K Hz, so the slider should be restricted to those values. And since frequencies follow an exponential scale, so should the slider.
+
+The computer can't make those statements easily. I guess an AI could do it, but maybe we know our synth is a bass synth, and even if it has a frequency parameter, it should only span between 50 and 1000 Hz ? This makes the problem even more difficult.
+
+So we can't only provide a SynthDef to the computer. We also need to provide metadatas about the SynthDef so the computer knows how to handle it.
+
+Here's how our `freq` parameter metadatas could look like:
+
+```
+(
+	symbol: \freq,
+	default: 440,
+	min: 20,
+	max: 20000,
+	scale: \exp,
+),
+```
+
+Since we're here, maybe metadatas aren't restricted to the synth parameter, but concern the whole SynthDef itself ? We could indicate a synth name, whether it is discrete or continuous, if it should be re-tuned when the scale changes...
+
+```
+(
+	name: "PercussiveSine",
+	symbol: \mySynth,
+	category: \basic,
+	type: \discrete,
+	tunable: true,
+)
+```
