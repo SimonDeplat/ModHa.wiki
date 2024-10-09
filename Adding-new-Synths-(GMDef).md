@@ -2,7 +2,7 @@ One of the purpose of the ModHa is to be able to quickly add new synths to your 
 
 #### Context: SuperCollider & the Graphical Module
 
-SuperCollider is an awesome tool to produce music. Any kind of music. However, I personally find that typing code can be a slow and tedious process, especially when you don't know how programming works. Graphical User Interfaces (GUI), on the other hand, sacrifices some liberty to give you quick control on the sound your making.
+SuperCollider is an awesome tool to produce music. Any kind of music. However, I personally find that typing code can be a slow and tedious process, especially when you don't know how programming works. Graphical User Interfaces (GUI), on the other hand, sacrifices some liberty to give you quick control over the sound your making.
 
 SuperCollider comes with a rather simple GUI system which, in my opinion, is lacking two features. First, it is visually outdated, with a Windows 95 feeling that doesn't feel as aesthetic as the sound SC produces. Second, widgets it provides are standard computer widgets. What I mean by that, is that music context calls for sliders that responds to mouse and keyboard inputs the way a guitar responds to hand movement. Music widgets can be designed to include advanced behaviours that allow live improvisation, that are adapted to some kind of sounds, etc.
 
@@ -10,7 +10,7 @@ Hence the reason why I started to develop the Graphical Module Quark, an extensi
 
 #### What is Modha ?
 
-ModHa simulates what a conductor & his orchestra might do. This is the SuperCollider part: a software architecture that deals with musicians and instruments, allowing to change the score of someone, plug someone else into a reverb, change everyone's tempo at once, etc. In order for you to control this, it provides a window with big shiny buttons, which is a simplified representation, a mirror, of the underlying algorithm.
+ModHa simulates what a conductor & his orchestra might do. This is the SuperCollider part: a software architecture that deals with musicians and instruments, allowing to change someone's score, plug someone else into a reverb, change everyone's tempo at once, etc. In order for you to control this, it provides a window with big shiny buttons, which is a simplified representation, a mirror, of the underlying algorithm.
 
 #### GMDef
 
@@ -40,18 +40,19 @@ SynthDef(\mySynth, { |out = 0, amp = 0.2, freq = 440|
 )
 ```
 
-Evaluating this once within SuperCollider will make it accessible. This is a simple sine with a percussive envelope. There's three distinct information that are important:
+Evaluating this once within SuperCollider will make it accessible. This is a simple sine with a percussive envelope.
+
+There's three distinct information that are important here:
 
 - `\mySynth`
 
 This is the synth definition name, a unique identifier that allows SuperCollider to retrieve the SynthDef when it should be played.
 
-- |out = 0, amp = 0.2, freq = 440|
+- `|out = 0, amp = 0.2, freq = 440|`
 
 Those are the synth parameters, which can modified. Notably, here, the changing the `freq` parameter will allow to pitch the synth.
 
-- ```
-var snd = SinOsc.ar(freq);
+- ```var snd = SinOsc.ar(freq);
 var env = EnvGen.kr(
 	Env.perc,
 	doneAction: Done.freeSelf
