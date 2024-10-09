@@ -27,15 +27,15 @@ First, you need to describe how the synth will sound. This follows a particular 
 ```
 (
 SynthDef(\mySynth, { |out = 0, amp = 0.2, freq = 440|
-	var snd = SinOsc.ar(freq);
-	var env = EnvGen.kr(
-		Env.perc,
-		doneAction: Done.freeSelf
-	);
-	snd = snd * env;
-	snd = snd * amp;
-	snd!2;
-	Out.ar(out, snd);
+    var snd = SinOsc.ar(freq);
+    var env = EnvGen.kr(
+        Env.perc,
+        doneAction: Done.freeSelf
+    );
+    snd = snd * env;
+    snd = snd * amp;
+    snd!2;
+    Out.ar(out, snd);
 }).add;
 )
 ```
@@ -52,17 +52,16 @@ This is the synth definition name, a unique identifier that allows SuperCollider
 
 Those are the synth parameters, which can modified. Notably, here, the changing the `freq` parameter will allow to pitch the synth.
 
-- 
-```var snd = SinOsc.ar(freq);
-var env = EnvGen.kr(
-	Env.perc,
-	doneAction: Done.freeSelf
-);
-snd = snd * env;
-snd = snd * amp;
-snd!2;
-Out.ar(out, snd);
-```
+- ```var
+  var env = EnvGen.kr(
+    Env.perc,
+    doneAction: Done.freeSelf
+  );
+  snd = snd * env;
+  snd = snd * amp;
+  snd!2;
+  Out.ar(out, snd);
+  ```
 
 This is the definition itself: a formula that describes the physics of the sound. In other word, this is signal processing.
 
@@ -86,11 +85,11 @@ Here's how our `freq` parameter metadatas could look like:
 
 ```
 (
-	symbol: \freq,
-	default: 440,
-	min: 20,
-	max: 20000,
-	scale: \exp,
+    symbol: \freq,
+    default: 440,
+    min: 20,
+    max: 20000,
+    scale: \exp,
 )
 ```
 
@@ -98,12 +97,18 @@ Since we're here, maybe metadatas aren't restricted to the synth parameter, but 
 
 ```
 (
-	name: "PercussiveSine",
-	symbol: \mySynth,
-	category: \basic,
-	type: \discrete,
-	tunable: true,
+    name: "PercussiveSine",
+    symbol: \mySynth,
+    category: \basic,
+    type: \discrete,
+    tunable: true,
 )
 ```
 
 So this is what a GMDef file is: a SynthDef along some metadatas that can be interpreted by the ModHa to include it inside its DAW architecture:
+
+![](img/overallArchitecture.png)
+
+#### GMDef file specifications
+
+/!\ IN CONSTRUCTION /!\

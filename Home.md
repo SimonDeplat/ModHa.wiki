@@ -8,4 +8,6 @@ Here's the topics list:
 
 - [[Getting started using the ModHa|Usage]]
 
+- [[Adding new synths & GMDef format specification|Adding-new-Synths-(GMDef)]]
+
 - [[Software Roadmap|Dev-Roadmap]]
