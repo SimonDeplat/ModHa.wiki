@@ -52,7 +52,8 @@ This is the synth definition name, a unique identifier that allows SuperCollider
 
 Those are the synth parameters, which can modified. Notably, here, the changing the `freq` parameter will allow to pitch the synth.
 
-- `var snd = SinOsc.ar(freq);
+- 
+```var snd = SinOsc.ar(freq);
 var env = EnvGen.kr(
 	Env.perc,
 	doneAction: Done.freeSelf
@@ -61,7 +62,7 @@ snd = snd * env;
 snd = snd * amp;
 snd!2;
 Out.ar(out, snd);
-`
+```
 
 This is the definition itself: a formula that describes the physics of the sound. In other word, this is signal processing.
 
