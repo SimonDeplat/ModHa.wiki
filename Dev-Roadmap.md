@@ -73,6 +73,7 @@ This page documents functionalities that are planned to be added to the ModHa. T
 - video tutorials production
 - sound design, more synths
 - GMStyle modification interface
+- player != playerView to implement multi-windowing system, with signal alogrithm
 
 #### After v1.0 Release
 
@@ -86,3 +87,4 @@ This page documents functionalities that are planned to be added to the ModHa. T
 - synthView: handles allow to resize controls
 - keyboard / MIDI allows to focus and manipulate widgets
 - multi sampler (with piano roll)
+- multi-computer setup
