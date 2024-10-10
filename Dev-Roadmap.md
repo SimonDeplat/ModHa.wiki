@@ -2,7 +2,7 @@ This page documents functionalities that are planned to be added to the ModHa. T
 
 #### To be fixed asap
 
-- ~gmDef[\loader] / ~gmDef[\textInput] should be window instances. I think this means implementing a proper windowing system now...
+- all clear
 
 #### Before BETA
 
@@ -35,16 +35,21 @@ This page documents functionalities that are planned to be added to the ModHa. T
 - 'sticky' implementation
 - save/load global project
   - save synth interconnections, fallback to defaultOut if needed
+  - how to store this ?
+    - A project folder should contain every save file to be easy to share
+    - But reusing some part of a project within an other project would be cool too
 - keyboard shortcuts
+  - SHIFT + letter: global command | letter: synth command ?
   - enter: play/stop
   - tab | ctrl + tab: switch tab
-  - s: show/hide sticky
+  - SHIFT + s: show/hide sticky
   - ctrl + s: save (but what ?)
   - ctrl + shift + s: save as (but what ?)
   - ctrl + o: load (but what ?)
   - ctrl + q: quit
   - ctrl + f: fullscreen
 - synth addition/deletion (UI)
+  - are synths global or local ?
 - synth parameters:
   - time parameter
   - frequency parameter
@@ -74,6 +79,8 @@ This page documents functionalities that are planned to be added to the ModHa. T
 - sound design, more synths
 - GMStyle modification interface
 - player != playerView to implement multi-windowing system, with signal alogrithm
+- protos/ folder should contain classes/ & instances/ folders, maybe a better system
+- is copy-paste system global or local to windows ?
 
 #### After v1.0 Release
 
