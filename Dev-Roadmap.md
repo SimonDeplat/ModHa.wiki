@@ -4,6 +4,10 @@ This page documents functionalities that are planned to be added to the ModHa. T
 
 - all clear
 
+#### To be fixed
+
+- all clear
+
 #### Before BETA
 
 - synth name indexing (reverb, reverb 2, etc)
