@@ -10,4 +10,6 @@ Here's the topics list:
 
 - [[Adding new synths & GMDef format specification|Adding-new-Synths-(GMDef)]]
 
+- [[GMDefDecoder: internal algorithm|GMDefDecoder:-Internal-Algorithm]]
+
 - [[Software Roadmap|Dev-Roadmap]]
