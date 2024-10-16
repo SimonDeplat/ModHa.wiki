@@ -23,6 +23,7 @@ init: { |self|
 },
 
 classVariable: "sharedData",
+
 method: { |self, argument|
     self[\instanceVariable] = argument;
 },
