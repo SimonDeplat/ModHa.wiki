@@ -6,17 +6,23 @@ ModHa is built with the SuperCollider language. So you'll need it installed!
 
 Check the [official SuperCollider download page](https://supercollider.github.io/downloads.html) to get started.
 
-#### Graphical-Module installation
+#### Downloading the project
 
-On top of SuperCollider, you will need the Graphical-Module Quark (extension) installed to display the software controls.
+Once SuperCollider is installed, you can fetch the ModHa Git repository, either using the GitHub interface (Code -> Download ZIP), or using `git clone https://github.com/SimonDeplat/ModHa.git` within a terminal.
 
-You can either use the dedicated interface (in ScIDE, Language > Quarks), or evaluate `Quarks.install("GraphicalModule");` to fetch the repository. Once the Quark is installed, you'll need to recompile the Class Library (CTRL + SHIFT + L, or restart ScIDE).
+Once this is done, I recommend you opening the `demo.scd` file within SuperCollider, which covers the rest of the installation.
 
-#### ModHa files
+Then, you'll be ready to [get started using the interface](Usage).
 
-When this is done, simply fetch the Git repository, either by hand or using `git clone https://github.com/SimonDeplat/ModHa.git`.
+#### GraphicalModule installation
 
-Then, you're ready to [get started using the interface](Usage)
+This is can be done easily by following the `demo.scd` file instructions.
+
+On top of SuperCollider, you will need the [GraphicalModule](https://github.com/SimonDeplat/Graphical-Module) Quark (extension) installed to display the software GUI.
+
+You can either use the dedicated interface (in ScIDE, Language > Quarks), or evaluate `Quarks.install("GraphicalModule");` to fetch the repository.
+
+Once the Quark is installed, you'll need to recompile the Class Library (CTRL + SHIFT + L, `thisProcess.recompile`, or restart ScIDE).
 
 ### Updates
 
@@ -26,4 +32,4 @@ Usually, you should update the Graphical-Module Quark when updating the ModHa, a
 
 Then, either re-download the Git repository or `git pull` to update your local repo.
 
-Keeping SuperCollider up-to-date might be a plus, although everything should work fine except if you run a very old version of SuperCollider.
+Keeping SuperCollider up-to-date might be a plus, although everything should work fine, except if you run a very old version of SuperCollider.
