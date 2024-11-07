@@ -1,16 +1,16 @@
-#### Introduction
+### Introduction
 
 Please note that ModHa is currently under BETA. This means it might be unstable, subject to change, not quite as good as you'd like, etc.
 
-This helpfile documents the `demo.scd` file, which provides an introduction to the ModHa functionnalities. It starts at the `Usage` section.
+This helpfile documents the `demo.scd` file, which provides an introduction to the ModHa functionalities. It starts at the `Usage` section.
 
-#### Setting up the ModHa
+### Setting up the ModHa
 
 After starting SuperCollider's IDE, two steps are needed to be able to use it.
 
-First, one need to boot SuperCollider's server so it can perform sound synthesis.
+First, one needs to boot SuperCollider's server so it can perform sound synthesis.
 
-This can be done by *evaluating* (placing the text cursor on the line, or within the ( block ), and pressing CTRL + ENTER) this command :
+This can be done by *evaluating* this command (placing the text cursor on the line, or within the *( block )*, and pressing CTRL + ENTER):
 
 ```
 s.boot;
@@ -18,7 +18,7 @@ s.boot;
 
 Please note that you can alternatively press CTRL + B, or right-click the Server window, then select `Boot Server`.
 
-Then, one needs to load the ModHa itself. This done by evaluating the `gmDefDecoder.scd` file. Within the `demo.scd` file, this can be done by evaluating:
+Then, one needs to load the ModHa itself. This is done by evaluating the `gmDefDecoder.scd` file. Within the `demo.scd` file, this can be done remotely by evaluating:
 
 ```
 (
@@ -30,7 +30,7 @@ this.executeFile(
 
 When evaluating this file, a global variable will be created within SuperCollider: `~gmDef`. This global variable gives access to several commands. Let's see the first one.
 
-#### Invoking single instruments
+### Invoking single instruments
 
 The easiest command to start with is:
 
@@ -86,7 +86,7 @@ This will give you a list of symbols associated with each instrument, that you c
 ~gmDef.invokeSingleView(symbol);
 ```
 
-#### Binding several instruments together
+### Binding several instruments together
 
 Let's get further and see the next command:
 
@@ -109,8 +109,6 @@ Looks familiar? Ok, let's slow down a bit to explain what's going on here.
 # TO BE REMOVED:
 
 #### Getting started
-
-
 
 This is a two steps process:
 
