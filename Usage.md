@@ -1,30 +1,120 @@
+#### Introduction
+
 Please note that ModHa is currently under BETA. This means it might be unstable, subject to change, not quite as good as you'd like, etc.
 
-#### Getting started
+This helpfile documents the `demo.scd` file, which provides an introduction to the ModHa functionnalities. It starts at the `Usage` section.
 
-First, you need to boot the SuperCollider server. To do so, either to press CTRL + B, evaluate `s.boot;`, or right-click the Server window, then select `Boot Server`.
+#### Setting up the ModHa
 
-The best way to use the ModHa is to use the *invokeGrid.scd* file as a template:
+After starting SuperCollider's IDE, two steps are needed to be able to use it.
+
+First, one need to boot SuperCollider's server so it can perform sound synthesis.
+
+This can be done by *evaluating* (placing the text cursor on the line, or within the ( block ), and pressing CTRL + ENTER) this command :
+
+```
+s.boot;
+```
+
+Please note that you can alternatively press CTRL + B, or right-click the Server window, then select `Boot Server`.
+
+Then, one needs to load the ModHa itself. This done by evaluating the `gmDefDecoder.scd` file. Within the `demo.scd` file, this can be done by evaluating:
 
 ```
 (
 this.executeFile(
     thisProcess.nowExecutingPath.dirname
     +/+ "gmDefDecoder.scd");
-
-~gmDef.invokeGrid([
-    ["Drum Section", \Kick, \CuboSnare],
-    ["Note Section", \Rhodes, \Luce],
-    ["Effect Section", \Reverb, \Reverb],
-]);
 )
 ```
 
-Evaluating this file (CTRL + ENTER) will bring forth a ModHa window instance with several available instruments, allowing you to make music.
+When evaluating this file, a global variable will be created within SuperCollider: `~gmDef`. This global variable gives access to several commands. Let's see the first one.
+
+#### Invoking single instruments
+
+The easiest command to start with is:
+
+```
+~gmDef.invokeSingleView(\Luce);
+```
+
+When evaluated, this command will bring forth a simple window:
+
+![](img/usage_singleView_luce_1.jpg)
+
+This is our first instrument, let's start making some noise:
+
+![](img/usage_singleView_luce_2.jpg)
+
+ This is pretty self-explanatory. Let's do the same with an other instrument:
+
+```~gmDef.invokeSingleView(\Rhodes);
+~gmDef.invokeSingleView(\Rhodes);
+```
+
+Now the interface is a little bit different:
+
+![](img/usage_singleView_rhodes_1.jpg)
+
+Before detailing those differences, let's just see quickly how to use it:
+
+![](img/usage_singleView_rhodes_2.jpg)
+
+Do not hesitate to try out controls to see what they change ! I won't detail those interfaces here, see their relative help page (yet to be redacted).
+
+But as you noticed, those two instruments have slightly different interfaces. This is because instruments themselves are different: Luce is a drone, it is a continuous synth that keeps playing indefinitely (like a didgeridoo would with circular breathing). Rhodes, on the other hand, is an instrument that emits discrete notes: sounds start at a precise point in time, last a certain duration, and vanish after some time (like a guitar, when plucked).
+
+Hence, they imply different interfaces. Currently, there are four instrument types within the ModHa:
+
+- continuous instruments: drones that keep playing indefinitely.
+
+- discrete instruments: instruments that emit discrete sounds.
+
+- effects: instruments that do not produce sound by themselves, but modify the sound they receive (like effect pedals). Please note that those synths cannot be used when using the  `invokeSingleView` command.
+
+- inputs: instruments that interface an external source, like a microphne, via the computer's soundcard.
+
+To get a list of every available instrument, sorted by type, evaluate this command:
+
+```
+~gmDef.dumpSynthsByType;
+```
+
+This will give you a list of symbols associated with each instrument, that you can use to invoke their windows:
+
+```
+~gmDef.invokeSingleView(symbol);
+```
+
+#### Binding several instruments together
+
+Let's get further and see the next command:
+
+```
+~gmDef.invokeInvoker;
+```
+
+This will bring front an interesting window:
+
+![](img/invoker.jpg)
+
+This window is split in two: on the bottom, a list of every available instrument the ModHa provides. On top, an interface we already saw in the previous example. Let's try clicking the `Luce` button right now to see what happens:
+
+![](img/singleLuce.jpg)
+
+Looks familiar? Ok, let's slow down a bit to explain what's going on here.
+
+[IN CONSTRUCTION]
+
+# TO BE REMOVED:
+
+#### Getting started
+
+
 
 This is a two steps process:
 
-- First, you need to load ModHa's architecture so that SuperCollider can interpret its commands. This is done by evaluating *gmDefDecoder.scd*. You can either evaluate it directly after opening it, or execute it using code as done in this example. This will create a global variable, `~gmDef`, which will give you access to the tools you need to get the program started. You only need do this once.
+- load ModHa
 
 - Once this is done, you can evaluate `~gmDef.invokeGrid(orchestra)` to invoke a window containing the desired orchestra. The orchestra is specified as an Array argument, containing 'sections' Arrays, which begin with a section name (a String), then an arbitrary number of valid ModHa synth Symbols:
   
