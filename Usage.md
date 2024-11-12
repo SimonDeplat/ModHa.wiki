@@ -98,11 +98,53 @@ This will bring front an interesting window:
 
 ![](img/invoker.jpg)
 
-This window is split in two: on the bottom, a list of every available instrument the ModHa provides. On top, an interface we already saw in the previous example. Let's try clicking the `Luce` button right now to see what happens:
+This window is split in two: on the bottom, a list of every available instrument the ModHa provides. They are sorted by types, then again by categories. On top, an interface we already saw in the previous example. Let's try clicking the `Luce` button (*continuous* > *drone*) right now to see what happens:
 
 ![](img/singleLuce.jpg)
 
-Looks familiar? Ok, let's slow down a bit to explain what's going on here.
+Looks familiar? Ok, use the 2D slider to turn it on, and get back to the previous window. Let's create another instrument: Bougie (*continuous* > *drone*). Again, use the 2D slider to turn it on. You should now have two distinct drones running.
+
+Let's get back to the first window, and click the "A" button:
+
+![](img/invokerRootFreq.jpg)
+
+Let's slow down a bit to explain what's going on here. But before we do, as drones can be tiring running constantly: most instrument have a mute button.
+
+![](img/mutedNotMuted.jpg)
+
+So if we only inspect the 'Luce' window just above, we'll quickly notice that there is no way to tune it. It is possible to change its octave, but not the note it plays. Same goes for the Bougie window. In fact, same goes with every instrument.
+
+However, we were able to tune both at once using this little interface:
+
+![](img/miniPlayerView.jpg)
+
+Let's get back to good ol' times, when computer music was but a crazy dream. How did composers play complex music ? They would use *orchestras*. So what's an orchestra: a  bunch of *instruments*, all directed by a *conductor*.
+
+This is what ModHa simulates. When using ModHa, you can see yourself as a *conductor*, deciding which *instruments* compose their *orchestra*, giving them *individual scores* to play, and *directing them all together*.
+
+It is time for some definitions. Please note there's two contexts: the 'orchestra mental image' we're using to understand how this works, and the ModHa software architecture, which is more technical. They're not quite the same. For example, what's called a *conductor* in the orchestra is called a *player* in the ModHa. More precisely, I use the *conductor* analogy to explain what the *player* does.
+
+- Player (*conductor*): it controls every connected *synth* at once when changing global parameters (parameters that are supposed to be the same for every synth): root frequency, tempo, rythm, scale, current beat, etc.
+
+- Synth (*instrument*): this is what makes sound! It is a parametric sound synthesis unit, with a dedicated graphical interface. It could be a kick, a drone, an effect, etc. There's four types of them: *continuous*, *discrete*, *effect*, or *input*.
+
+- Orchestra (*orchestra*): a collection of one or more *synth(s)*, usually connected to a *player*. The *player* manipulates the whole *orchestra* at once.
+
+- Section (section): an *orchestra* subsection, containing one or more *synth(s)*, for a example, a 'rythm' *section* could regroup a kick, a snare and a cymbal.
+
+Now that we have a better understanding of the ModHa context, let's see  the previous example again:
+
+```
+~gmDef.invokeInvoker;
+```
+
+What this command really does is:
+
+- creating a *player* and an interface to control it
+
+- creating an interface to add *synths* to your *orchestra*
+
+![](img/invokerExplained.jpg)
 
 [IN CONSTRUCTION]
 
