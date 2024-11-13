@@ -176,21 +176,31 @@ This is similar to the previous one, but this time, instead of creating new wind
 
 It starts with a different *player* interface:
 
-
+![](img/orchestraPlayer.jpg)
 
 In fact, this interface almost doesn't provide more control than the previous one over the *player*, it is, however, much easier to manipulate.
 
-In addition to the *player*, this interface starts with an empty *orchestra*. Unlike previous example, *synths* can't be added directly. First, one needs to create a *section*, which can be seen as a *synth* subgroup within the orchestra:
+In addition to the *player*, this interface starts with an empty *orchestra*. Unlike previous example, *synths* can't be added directly. First, one needs to create a *section*, which can be seen as a *synth* subgroup within the orchestra. To do so, click on the '+' button on the top right corner of the window:
 
+![](img/addSection.jpg)
 
+You'll be prompted for a *section* name. Make sure it is unique:
 
-Once the section has been created, it appears on the top menu and can be accessed from here. Now, one can add synths to the *section*:
+![](img/sectionName.jpg)
 
+Once the *section* has been created, it appears on the top menu and can be accessed from here:
 
+![](img/orchestraTopMenu.jpg)
 
-As before, this will bring up a *synth* selection menu, and once the *synth* is selected, it will appear within the interface:
+Now, one can add *synths* to the *section*, using the '+' button on top of the left menu. As before, this will bring up a *synth* selection menu, and once the *synth* is selected, it will appear within the interface:
 
+![](img/orchestraNewSynth.jpg)
 
+The new *synth* is automatically connected to the *player*.
+
+Now, we can repeat this process to add *sections* and *synths* to our *orchestra*:
+
+![](img/orchestraFinal.jpg)
 
 Which concludes this general introduction to the ModHa.
 
@@ -200,91 +210,4 @@ Topics are covered in depth in their own helpfiles.
 
 Have fun making music!
 
-# TO BE REMOVED:
-
-#### Getting started
-
-This is a two steps process:
-
-- load ModHa
-
-- Once this is done, you can evaluate `~gmDef.invokeGrid(orchestra)` to invoke a window containing the desired orchestra. The orchestra is specified as an Array argument, containing 'sections' Arrays, which begin with a section name (a String), then an arbitrary number of valid ModHa synth Symbols:
-  
-  ```
-  [
-      ["Drum Section", \Kick, \CuboSnare],
-      ["Note Section", \Rhodes, \Luce],
-      ["Effect Section", \Reverb, \Reverb],
-  ]
-  ```
-
-*note:* we'll be using this orchestra for the following examples
-
-To get an overview of ModHa's available synth Symbols, evaluate `~gmDef.dumpSynthsByType;`. This will output available synths within SuperCollider's Post window, sorted by type. Currently, there are 4 synth types:
-
-- _continuous_: a constant synth (a drone).
-- _discrete_: a synth that starts then ends at specific points in time, like a guitar note.
-- _effect_: a synth that takes other synths as inputs and modify their sound, like a guitar pedal.
-- _input_: a synth that allows to plug external sources within the ModHa.
-
-#### The interface
-
-Now, that the program is started, let's get into it:
-
-<img src="img/helloWorldDoc.png" title="" alt="" data-align="center">
-
-ModHa tries to maintain as much simplicity as possible. Most of the time, the window will display one or two menus on the screen, and a specific interface.
-
-When the program starts, it will display the 'Player Interface', which can be accessed by clicking the main menu's leftmost button.
-
-The *Player* is the conductor of our orchestra. It will modify every instrument at once, so that they keep playing together. Mainly, it will ensure they play with the same rythm, and the same scale. It will also start and stop the orchestra.
-
-We'll get back to the *Player* a little bit later.
-
-In addition to the *Player*, the main menu allows access to every sections of the orchestra (which have been defined with `~gmDef.invokeGrid(orchestra)`):
-
-<img src="img/mainMenu.png" title="" alt="" data-align="center">
-
-Selecting a section will display its focused instrument (synth) interface, and will display an other menu on the left side, which allows to navigate between the section instruments:
-
-<img src="img/sectionView.png" title="" alt="" data-align="center">
-
-#### Making some sound
-
-Let's stop explanations for now, and let's make some sound!
-
-For now, the easiest way to do so is to use the 'Luce' instrument, a *continuous* synth, which is in the 'Note Section'. It can be activated by clicking/moving the mouse within its 2DSlider interface:
-
-<img src="img/luceDemo.png" title="" alt="" data-align="center">
-
-Once you've got some sound, you can start playing with the `BW Ratio` slider, the `spread` slider, and the `freq mul.` selector.
-
-#### Tuning with the Player
-
-You've probably noticed that the `freq mul.` selector allows you to jump by octaves, but that you cannot control the instrument frequency.
-
-In the ModHa, most instruments do not have direct control of their frequency. Instead, they're all controlled at once by the *Player*. Let's get back to its interface, and play with the frequency interface:
-
-<img src="img/freqInterface.png" title="" alt="" data-align="center">
-
-Either by using the slider or the named buttons, you can tune the whole orchestra at once, ensuring every instrument plays the same scale. This is also true for the rythm interface.
-
-#### Starting rythm
-
-For now, *continuous* synths can be played and heard, but *discrete* cannot. This is because the *Player*'s rythm didn't start yet. Let's start it now using the dedicated button:
-
-<img src="img/startStop.png" title="" alt="" data-align="center">
-
-#### Drawing rythm
-
-Now that the Player is giving rythm (like a conductor would conduct the orchestra with their baton), we can see how *discrete* instrument operates. Let's get back to the Drum Section, and assign a rythm to the Kick instrument:
-
-![](img/sequencer.png)
-
-This can be confusing at first, but playing a *discrete* instrument requires two steps:
-
-- first, starting the *Player* rythm
-
-- second, 'drawing' the rythm that should be played within the instrument sequencer
-
-Again, you can also try out other controls to see how they modify the instrument sound.
+# 
