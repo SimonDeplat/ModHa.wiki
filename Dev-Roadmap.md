@@ -32,8 +32,6 @@ This page documents functionalities that are planned to be added to the ModHa. T
   
   - amp -> limiter (+ spectro)
 
-- BETA documentation
-
 #### After BETA Release
 
 - 'sticky' implementation
@@ -52,8 +50,6 @@ This page documents functionalities that are planned to be added to the ModHa. T
   - ctrl + o: load (but what ?)
   - ctrl + q: quit
   - ctrl + f: fullscreen
-- synth addition/deletion (UI)
-  - are synths global or local ?
 - synth parameters:
   - time parameter
   - frequency parameter
@@ -82,8 +78,6 @@ This page documents functionalities that are planned to be added to the ModHa. T
 - video tutorials production
 - sound design, more synths
 - GMStyle modification interface
-- player != playerView to implement multi-windowing system, with signal alogrithm
-- protos/ folder should contain classes/ & instances/ folders, maybe a better system
 - is copy-paste system global or local to windows ?
 
 #### After v1.0 Release
